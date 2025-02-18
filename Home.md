@@ -1,10 +1,8 @@
 # 📌 CUMBREXTREME  
-Breve descripción del proyecto.  
+CumbreXtreme es una aplicación diseñada para conectar a senderistas, facilitar la planificación de rutas, garantizar la seguridad en cada aventura y brindar implemetos necesarios para las actividades. Los usuarios podrán acceder a mapas interactivos, unirse a grupos de senderismo, participar en eventos, y contar con herramientas de seguridad como geolocalización en tiempo real y un botón de emergencia para compartir su ubicación con un contacto de confianza.  
 
-## 👥 Nombre del Grupo  
-Listado de integrantes con fotos y mini biografías.  
-
-## 🚀 Integrantes  
+## 👥 Github Gang  
+  
 | Nombre  | Foto  | Mini Biografía  |
 |---------|------|----------------|
 | **Juan Pérez** | ![Foto](URL_de_la_imagen) | Desarrollador backend, apasionado por Java y Spring Boot. |
@@ -12,13 +10,13 @@ Listado de integrantes con fotos y mini biografías.
 
 ## 📂 Sección de Entregables  
 ### 📌 Diagrama de Casos de Uso  
-![Diagrama de casos de uso](URL_DE_LA_IMAGEN)  
+
 
 ### 📌 Diagrama de Clases  
-![Diagrama de clases](URL_DE_LA_IMAGEN)  
+
 
 ### 📌 Mockups de Pantallas  
-[Enlace a los mockups en Balsamiq o MarvelApp](URL)  
+ 
 
 ## 📜 README.md  
 Para más detalles sobre el proyecto, consulta el [README.md](URL_DEL_README).  
