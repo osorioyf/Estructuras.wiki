@@ -7,7 +7,7 @@ CumbreXtreme es una aplicación diseñada para conectar a senderistas, facilitar
 |---------|------|----------------|
 | **David Roa** | | Buenas!! Soy David estudiante de quinto semestre en ingenieria de sistemas, naci y vivo en Bogota y actualmente tengo 20 años, soy una persona que le gusta mucho los deportes en especial la natacion, me encanta los animales, mas que todo los gatos(Soy dueño de (8), me gusta muchoa todo el tema de desarrollo en back y conocer mas sobre las tecnologias y los avanzes que me puedan ayudar a crecer y mejorar. |
 | **Daniel Osorio** |
-<img src="https://github.com/user-attachments/assets/18574572-887c-4fb6-a6a7-524b436c67ef" width="100">
+![Foto] <img src="https://github.com/user-attachments/assets/18574572-887c-4fb6-a6a7-524b436c67ef" width="100">
 | Soy Daniel, estudiante de sexto semestre en ingenieria de sistemas, tengo 20 años, soy de Bogota. Me gusta mucho escuchar música y jugar fútbol, estoy en la selección de la facultad. Me apasiona pasar tiempo con mi familia, en especial con mi perro. Me interesa mucho aprender y cada día estar enriquecerme sobre temas de tecnología y temas que me permitan mejorar mis habilidades en mi carrera. |
 | **Fabio Triana** | ![Foto](URL_de_la_imagen) | UX/UI designer, especialista en Balsamiq y diseño de interfaces. |
 
