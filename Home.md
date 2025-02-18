@@ -11,10 +11,10 @@ CumbreXtreme es una aplicación diseñada para conectar a senderistas, facilitar
 
 ## 📂 Sección de Entregables  
 ### 📌 Historias de Usuario
-<img src="https://github.com/user-attachments/assets/e58115d7-0fb0-48a9-9036-35413e8cad9a" width="10000!>
-<img src="https://github.com/user-attachments/assets/e3a00781-1018-40da-b41d-9ac21b5901e5" width="10000!>
-<img src="https://github.com/user-attachments/assets/c45aaafb-4a69-48ca-9518-5c08949f2e8f" width="10000!>
-<img src="https://github.com/user-attachments/assets/d8fefa92-1f7e-4d63-948b-88bd63dcc268" width="10000!>
+<img src="https://github.com/user-attachments/assets/e58115d7-0fb0-48a9-9036-35413e8cad9a" width="10000">
+<img src="https://github.com/user-attachments/assets/e3a00781-1018-40da-b41d-9ac21b5901e5" width="10000">
+<img src="https://github.com/user-attachments/assets/c45aaafb-4a69-48ca-9518-5c08949f2e8f" width="10000">
+<img src="https://github.com/user-attachments/assets/d8fefa92-1f7e-4d63-948b-88bd63dcc268" width="10000">
   
 
 
