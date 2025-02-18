@@ -10,7 +10,12 @@ CumbreXtreme es una aplicación diseñada para conectar a senderistas, facilitar
 | **Fabio Triana** | <img src="https://github.com/user-attachments/assets/fbf6f8ae-2f3d-49e6-ae9c-6f2572725cbd" width="2000"> | Mi nombre es Fabio, tengo 20 años y soy de Barbosa, Santander. Desde siempre me ha interesado el mundo de la tecnología y el desarrollo de proyectos, especialmente todo el trabajo que hay detrás para hacer que una idea se convierta en realidad. Me gusta aprender cosas nuevas, enfrentar desafíos y encontrar soluciones creativas a los problemas. Más allá de la tecnología, disfruto de viajar con amigos. Me considero una persona perseverante. Mi objetivo es seguir creciendo como desarrollador y aportar con mis conocimientos a proyectos innovadores que marquen la diferencia. |
 
 ## 📂 Sección de Entregables  
-### 📌 Diagrama de Casos de Uso  
+### 📌 Historias de Usuario
+<img src="https://github.com/user-attachments/assets/e58115d7-0fb0-48a9-9036-35413e8cad9a" width="10000!>
+<img src="https://github.com/user-attachments/assets/e3a00781-1018-40da-b41d-9ac21b5901e5" width="10000!>
+<img src="https://github.com/user-attachments/assets/c45aaafb-4a69-48ca-9518-5c08949f2e8f" width="10000!>
+<img src="https://github.com/user-attachments/assets/d8fefa92-1f7e-4d63-948b-88bd63dcc268" width="10000!>
+  
 
 
 ### 📌 Diagrama de Clases  
