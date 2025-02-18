@@ -5,8 +5,9 @@ CumbreXtreme es una aplicación diseñada para conectar a senderistas, facilitar
   
 | Nombre  | Foto  | Mini Biografía  |
 |---------|------|----------------|
-| **Juan Pérez** | ![Foto](URL_de_la_imagen) | Desarrollador backend, apasionado por Java y Spring Boot. |
-| **María López** | ![Foto](URL_de_la_imagen) | UX/UI designer, especialista en Balsamiq y diseño de interfaces. |
+| **David Roa** | ![Foto](URL_de_la_imagen) | Desarrollador backend, apasionado por Java y Spring Boot. |
+| **Daniel Osorio** | ![Foto](URL_de_la_imagen) | UX/UI designer, especialista en Balsamiq y diseño de interfaces. |
+| **Fabio Triana** | ![Foto](URL_de_la_imagen) | UX/UI designer, especialista en Balsamiq y diseño de interfaces. |
 
 ## 📂 Sección de Entregables  
 ### 📌 Diagrama de Casos de Uso  
