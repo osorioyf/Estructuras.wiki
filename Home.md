@@ -14,6 +14,8 @@ CumbreXtreme es una aplicación diseñada para conectar a senderistas, facilitar
 
 
 ### 📌 Diagrama de Clases  
+<img src= "https://github.com/user-attachments/assets/dc51cbd9-d18a-4399-ba4b-3f81c9fca952" width="50000">
+
 
 
 ### 📌 Mockups de Pantallas  
